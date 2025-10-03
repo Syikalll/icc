@@ -1,0 +1,28 @@
+# Rahasia / konfigurasi lokal
+config.php
+.env
+*.local.php
+*.ini
+
+# Uploads (file user) - JANGAN dipush
+uploads/
+!uploads/.gitkeep
+
+# Vendor / tools
+vendor/
+node_modules/
+
+# Cache / logs / temp
+storage/
+cache/
+tmp/
+*.log
+*.cache
+sessions/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.code-workspace
